@@ -1,0 +1,65 @@
+item_id,dish_name,cuisine,veg,spice_level,price,allergens,category
+M001,Idli (2 pcs) with Sambar,South Indian,Yes,1,60,none,Main
+M002,Masala Dosa,South Indian,Yes,2,110,none,Main
+M003,Ghee Roast Dosa,South Indian,Yes,1,140,dairy,Main
+M004,Paneer Dosa,South Indian,Yes,2,160,dairy,Main
+M005,Medu Vada (2 pcs),South Indian,Yes,2,70,none,Side
+M006,Pongal with Coconut Chutney,South Indian,Yes,1,90,dairy;nuts,Main
+M007,Chettinad Chicken Curry,South Indian,No,5,260,none,Main
+M008,Chicken 65,South Indian,No,4,220,egg,Side
+M009,Kerala Fish Curry,South Indian,No,4,280,fish,Main
+M010,Prawn Masala,South Indian,No,4,320,shellfish,Main
+M011,Curd Rice,South Indian,Yes,1,90,dairy,Main
+M012,Lemon Rice with Peanuts,South Indian,Yes,2,100,nuts,Main
+M013,Rava Kesari,South Indian,Yes,1,70,dairy;nuts;gluten,Dessert
+M014,Parotta (2 pcs),South Indian,Yes,1,60,gluten,Side
+M015,Mutton Sukka,South Indian,No,5,340,none,Main
+M016,Paneer Butter Masala,North Indian,Yes,2,240,dairy;nuts,Main
+M017,Dal Tadka,North Indian,Yes,2,170,none,Main
+M018,Chole Bhature,North Indian,Yes,3,180,gluten,Main
+M019,Butter Chicken,North Indian,No,2,290,dairy;nuts,Main
+M020,Kaju Curry,North Indian,Yes,2,250,nuts;dairy,Main
+M021,Aloo Gobi,North Indian,Yes,3,160,none,Main
+M022,Chicken Tikka,North Indian,No,3,260,dairy,Side
+M023,Butter Naan,North Indian,Yes,1,50,dairy;gluten,Side
+M024,Tandoori Roti,North Indian,Yes,1,30,gluten,Side
+M025,Jeera Rice,North Indian,Yes,1,120,none,Side
+M026,Rajma Chawal,North Indian,Yes,2,170,none,Main
+M027,Hyderabadi Chicken Biryani,North Indian,No,4,280,dairy,Main
+M028,Veg Biryani with Cashews,North Indian,Yes,3,220,nuts;dairy,Main
+M029,Gulab Jamun (2 pcs),North Indian,Yes,1,80,dairy;gluten,Dessert
+M030,Badam Kheer,North Indian,Yes,1,110,nuts;dairy,Dessert
+M031,Veg Hakka Noodles,Chinese,Yes,2,180,soy;gluten,Main
+M032,Chicken Schezwan Noodles,Chinese,No,5,230,soy;gluten;egg,Main
+M033,Veg Fried Rice,Chinese,Yes,1,170,soy,Main
+M034,Egg Fried Rice,Chinese,No,1,180,egg;soy,Main
+M035,Gobi Manchurian,Chinese,Yes,3,170,soy;gluten,Side
+M036,Chilli Paneer,Chinese,Yes,4,220,dairy;soy,Side
+M037,Kung Pao Chicken,Chinese,No,4,270,nuts;soy,Main
+M038,Chilli Chicken,Chinese,No,4,240,soy;egg,Side
+M039,Veg Spring Rolls,Chinese,Yes,2,150,gluten;soy,Side
+M040,Hot and Sour Veg Soup,Chinese,Yes,4,120,soy,Side
+M041,Sweet Corn Chicken Soup,Chinese,No,1,130,egg,Side
+M042,Margherita Pizza,Italian,Yes,1,280,dairy;gluten,Main
+M043,Penne Arrabbiata,Italian,Yes,3,260,gluten,Main
+M044,Pesto Pasta,Italian,Yes,1,290,nuts;dairy;gluten,Main
+M045,Chicken Alfredo Pasta,Italian,No,1,320,dairy;gluten,Main
+M046,Garlic Bread,Italian,Yes,1,120,dairy;gluten,Side
+M047,Bruschetta,Italian,Yes,1,140,gluten,Side
+M048,Tiramisu,Italian,Yes,1,180,dairy;egg;gluten,Dessert
+M049,Veg Burger,Continental,Yes,2,150,gluten;dairy,Main
+M050,Grilled Chicken Steak,Continental,No,2,350,dairy,Main
+M051,French Fries,Continental,Yes,1,100,none,Side
+M052,Fish and Chips,Continental,No,1,320,fish;gluten;egg,Main
+M053,Caesar Salad,Continental,No,1,220,egg;dairy;fish,Side
+M054,Peri Peri Chicken Wings,Continental,No,5,260,none,Side
+M055,Paneer Tikka Wrap,Continental,Yes,3,190,dairy;gluten,Main
+M056,Thai Green Curry with Rice,Thai,Yes,3,280,soy,Main
+M057,Chicken Satay with Peanut Sauce,Thai,No,2,260,nuts;soy,Side
+M058,Pad Thai Noodles,Thai,No,3,290,nuts;egg;shellfish;soy,Main
+M059,Tom Yum Soup,Thai,No,5,170,shellfish,Side
+M060,Mango Sticky Rice,Thai,Yes,1,160,none,Dessert
+M061,Fresh Lime Soda,Beverages,Yes,1,60,none,Beverage
+M062,Filter Coffee,Beverages,Yes,1,40,dairy,Beverage
+M063,Mango Lassi,Beverages,Yes,1,90,dairy,Beverage
+M064,Masala Chaas,Beverages,Yes,2,50,dairy,Beverage
