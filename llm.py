@@ -11,7 +11,7 @@ import time
 from pathlib import Path
 
 PROMPTS_DIR = Path(__file__).parent / "prompts"
-DEFAULT_MODEL = "openai/gpt-oss-120b"
+DEFAULT_MODEL = "openai/gpt-oss-20b"
 
 
 class AIError(RuntimeError):
