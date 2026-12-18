@@ -2,7 +2,7 @@
 
 Customers describe what they want in one sentence ("veg, spicy, under ₹250, I'm allergic to nuts") and get **3 dishes + a main/side combo, chosen only from the uploaded menu**.
 
-**Live app:** _paste your Streamlit Community Cloud link here_
+**Live app:** https://restaurant-menu-recommender.streamlit.app/
 **Student:** Sadhanaa S · T.I.M.E. Generative AI Placement Training · Mini-project AI-08
 **Tech:** Streamlit · Groq API · pandas
 
