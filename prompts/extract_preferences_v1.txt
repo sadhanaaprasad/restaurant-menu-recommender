@@ -1,0 +1,2 @@
+Extract the customer's food preferences from their message.
+Return JSON with keys: diet, max_budget, spice, cuisines, avoid_allergens, notes.

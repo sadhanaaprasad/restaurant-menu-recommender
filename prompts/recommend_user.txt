@@ -1,0 +1,6 @@
+Customer request: """{{REQUEST}}"""
+Confirmed preferences: {{PREFS}}
+Total budget: {{BUDGET}}
+
+CANDIDATE DISHES (CSV):
+{{CANDIDATES}}
