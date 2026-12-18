@@ -6,6 +6,7 @@ Run locally:  streamlit run app.py
 """
 from __future__ import annotations
 
+import base64
 from pathlib import Path
 
 import pandas as pd
@@ -19,6 +20,36 @@ ALLERGEN_OPTIONS = list(core.ALLERGEN_SYNONYMS.keys())
 SPICE_LABELS = {0: "Any", 1: "1 · Not spicy", 2: "2 · Mild", 3: "3 · Medium", 4: "4 · Spicy", 5: "5 · Very spicy"}
 
 st.set_page_config(page_title="Menu Recommender", page_icon="🍽️", layout="wide")
+
+_DOODLES = "data:image/svg+xml;base64," + base64.b64encode((Path(__file__).parent / "assets" / "doodles.svg").read_bytes()).decode()
+st.markdown("""
+<style>
+.stApp { background-color: #F6EAD7; background-image: url("__DOODLES__"), radial-gradient(#E3C9A3 2.5px, transparent 3px);
+    background-size: 900px 900px, 22px 22px; }
+[data-testid="stAppViewContainer"], [data-testid="stHeader"] { background: transparent !important; }
+.checker-banner { height: 30px; margin: 0 0 18px 0; border-radius: 8px; border: 2px solid #7A3B1D;
+    background-image: repeating-linear-gradient(90deg, #B5541E 0 14px, #F6EAD7 14px 28px); }
+h1, h2, h3, h4 { color: #7A3B1D !important; }
+[data-testid="stSidebar"] { background: #EAD7BC; }
+[data-testid="stVerticalBlockBorderWrapper"] { background: #FFFDF8; border-radius: 16px;
+    border: 1.5px solid #C9822B !important; box-shadow: 0 4px 12px rgba(122, 59, 29, 0.12); }
+[data-testid="stMetric"] { background: #FFFDF8; border-radius: 14px; padding: 12px 16px; border: 1.5px solid #C9822B; }
+[data-testid="stMetricValue"] { color: #7A3B1D !important; }
+[data-testid="stTextArea"] [data-baseweb="textarea"] { background: #FFFFFF !important; border: 3px solid #C9822B !important;
+    border-radius: 14px !important; }
+[data-testid="stTextArea"] textarea { background: #FFFFFF !important; color: #2B1A10 !important;
+    caret-color: #2B1A10; -webkit-text-fill-color: #2B1A10; }
+[data-testid="stTextArea"] textarea::placeholder { color: #9A8573 !important; -webkit-text-fill-color: #9A8573; }
+.stButton > button { border-radius: 999px; font-weight: 600; border-color: #C9822B; }
+.stButton > button[kind="primary"], button[data-testid="stBaseButton-primary"] { background: #B5541E !important;
+    color: #FFF3E6 !important; border-color: #B5541E !important; }
+[data-testid="stSlider"] div[role="slider"] { background: transparent !important; box-shadow: none !important;
+    border: none !important; width: 30px !important; height: 30px !important; }
+[data-testid="stSlider"] div[role="slider"]::after { content: "☕"; font-size: 24px; line-height: 1;
+    position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }
+</style>
+<div class="checker-banner"></div>
+""".replace("__DOODLES__", _DOODLES), unsafe_allow_html=True)
 
 # ----------------------------------------------------------------------------- sidebar
 with st.sidebar:
@@ -153,7 +184,7 @@ if "prefs" in st.session_state:
     for n in st.session_state.prefs_notes:
         st.info(n)
 
-    with st.form("prefs_form"):
+    with st.container(border=True):
         a, b, c = st.columns(3)
         diet = a.selectbox("Diet", ["any", "veg", "non-veg"], key="f_diet")
         no_budget = b.checkbox("No budget limit", key="f_no_budget")
@@ -162,7 +193,7 @@ if "prefs" in st.session_state:
         d, e = st.columns(2)
         cuisines = d.multiselect("Cuisines (empty = any)", sorted(menu["cuisine"].unique()), key="f_cuisines")
         allergens = e.multiselect("Avoid allergens", allergen_choices(), key="f_allergens")
-        go = st.form_submit_button("🍛 Find my dishes", type="primary")
+        go = st.button("🍛 Find my dishes", type="primary")
 
     with st.expander("Raw AI output (JSON)"):
         st.json(st.session_state.raw_prefs)
